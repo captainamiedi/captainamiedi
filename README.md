@@ -1,6 +1,6 @@
 ## Hi there 👋, I'm Bright
 
-I'm a **Senior Software Developer** with over **7 years of experience** in designing and building **scalable, high-performance applications**. I enjoy tackling complex problems, optimizing systems, and developing innovative solutions in **backend development, AI, blockchain, and fintech**.  
+I'm a **Senior Software Developer** with over **9 years of experience** in designing and building **scalable, high-performance applications**. I enjoy tackling complex problems, optimizing systems, and developing innovative solutions in **backend development, AI, blockchain, and fintech**.  
 
 ### 🚀 What I Do  
 - 🔭 I build **scalable applications** and **high-performance systems**.  
